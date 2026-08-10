@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A Question</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="out.css">
+</head>
+<body>
+
+<div class="paws" id="paws" aria-hidden="true"></div>
+
+<main class="card" role="dialog" aria-labelledby="question" aria-describedby="hint">
+  <div class="ears">
+    <div class="ear left"></div>
+    <div class="ear right"></div>
+  </div>
+
+  <div class="eyebrow">a small question</div>
+  <div class="whiskers">🐾 😺 🐾</div>
+
+  <h1 id="question">Will you go out with me this weekend?</h1>
+  <p class="sub">no pressure, just my heart on the line</p>
+
+  <div class="buttons" role="group" aria-label="Answer choices">
+    <button type="button" id="yesBtn">Yes!</button>
+    <button type="button" id="noBtn">No</button>
+  </div>
+
+  <div class="hint" id="hint" aria-live="polite"></div>
+
+  <div class="result" id="result" aria-live="assertive"></div>
+</main>
+
+<script src="out.js" defer></script>
+</body>
+</html>
